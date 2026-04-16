@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-benz-6365e6a9f6-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: dynamic-benz-6365e6a9f6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
